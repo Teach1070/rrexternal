@@ -1,0 +1,27 @@
+# Build artifacts
+*.obj
+*.exe
+!usb_efi/*.efi
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.log
+*.cfg
+imgui.ini
+
+# IDE
+.vs/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+
+# Archive (old probes, exes, test files)
+_archive/
+
+# Large dumps (re-generate with redump.bat after each patch)
+dumpout/
+
+# UEFI shell binary (download separately from EDK2)
+usb_efi/EFI/Boot/bootx64.efi
